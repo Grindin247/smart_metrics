@@ -1,0 +1,107 @@
+{
+  "catalog": {
+    "family_steps_count": {
+      "display_name": "Steps",
+      "unit": "count",
+      "description": "Daily step count"
+    },
+    "family_weight_kg": {
+      "display_name": "Weight",
+      "unit": "kg",
+      "description": "Body weight in kilograms"
+    },
+    "family_blood_pressure_sys": {
+      "display_name": "Blood Pressure (Systolic)",
+      "unit": "mmHg",
+      "description": "Systolic blood pressure"
+    },
+    "family_blood_pressure_dia": {
+      "display_name": "Blood Pressure (Diastolic)",
+      "unit": "mmHg",
+      "description": "Diastolic blood pressure"
+    },
+    "family_sleep_hours": {
+      "display_name": "Sleep Duration",
+      "unit": "hours",
+      "description": "Sleep duration"
+    },
+    "family_sleep_quality": {
+      "display_name": "Sleep Quality",
+      "unit": "%",
+      "description": "Sleep quality percent"
+    },
+    "family_mood_score": {
+      "display_name": "Mood",
+      "unit": "1-10",
+      "description": "Mood rating 1-10"
+    },
+    "family_weight_lb": {
+      "display_name": "Weight",
+      "unit": "lb",
+      "description": "Body weight (lb)"
+    },
+    "family_blood_pressure_systolic_mmhg": {
+      "display_name": "BP Systolic",
+      "unit": "mmHg",
+      "description": "Blood Pressure Systolic"
+    },
+    "family_blood_pressure_diastolic_mmhg": {
+      "display_name": "BP Diastolic",
+      "unit": "mmHg",
+      "description": "Blood Pressure Diastolic"
+    },
+    "family_sleep_duration_minutes": {
+      "display_name": "Sleep Duration",
+      "unit": "min",
+      "description": "Total sleep in minutes"
+    },
+    "family_sleep_duration_hours": {
+      "display_name": "Sleep Duration",
+      "unit": "h",
+      "description": "Total sleep in hours"
+    },
+    "family_stress_score": {
+      "display_name": "Stress Score",
+      "unit": "score",
+      "description": "Subjective stress (higher is worse)"
+    },
+    "family_heartrate_bpm": {
+      "display_name": "Heart Rate",
+      "unit": "bpm",
+      "description": "Heart rate"
+    },
+    "family_chores_completed": {
+      "display_name": "Chores Completed",
+      "unit": "bool",
+      "description": "Completed all chores (1=true)"
+    }
+  },
+  "aliases": {
+    "steps": "steps_count",
+    "step_count": "steps_count",
+    "daily_steps": "steps_count",
+    "weight": "weight_kg",
+    "body_weight": "weight_kg",
+    "weight_lb": "weight_lb",
+    "weight_lbs": "weight_lb",
+    "lbs": "weight_lb",
+    "bp_systolic": "blood_pressure_systolic_mmhg",
+    "systolic": "blood_pressure_systolic_mmhg",
+    "bp_diastolic": "blood_pressure_diastolic_mmhg",
+    "diastolic": "blood_pressure_diastolic_mmhg",
+    "blood_pressure_sys": "blood_pressure_systolic_mmhg",
+    "blood_pressure_dia": "blood_pressure_diastolic_mmhg",
+    "sleep": "sleep_duration_minutes",
+    "sleep_minutes": "sleep_duration_minutes",
+    "sleep_hours": "sleep_duration_hours",
+    "mood": "mood_score",
+    "happiness": "mood_score",
+    "stress": "stress_score",
+    "heart rate": "heartrate_bpm",
+    "heart_rate": "heartrate_bpm",
+    "hr": "heartrate_bpm",
+    "bpm": "heartrate_bpm",
+    "completed all chores": "chores_completed",
+    "chores": "chores_completed"
+  }
+}

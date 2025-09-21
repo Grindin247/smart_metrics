@@ -1,0 +1,68 @@
+{
+  "id": null,
+  "title": "Family Metrics (Dynamic)",
+  "timezone": "browser",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "10s",
+  "templating": {
+    "list": [
+      {
+        "name": "metric",
+        "label": "Metric",
+        "type": "query",
+        "datasource": {
+          "type": "prometheus",
+          "uid": "prometheus"
+        },
+        "query": "label_values({__name__=~\"family_.*\"}, __name__)",
+        "includeAll": false,
+        "refresh": 2,
+        "sort": 1,
+        "multi": false
+      },
+      {
+        "name": "member",
+        "label": "Member",
+        "type": "query",
+        "datasource": {
+          "type": "prometheus",
+          "uid": "prometheus"
+        },
+        "query": "label_values($metric, member)",
+        "includeAll": true,
+        "refresh": 2,
+        "sort": 1,
+        "multi": true,
+        "allValue": ".*",
+        "regex": ""
+      }
+    ]
+  },
+  "panels": [
+    {
+      "type": "timeseries",
+      "title": "Selected Metric by Member",
+      "gridPos": {
+        "h": 14,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "targets": [
+        {
+          "expr": "$metric{member=~\"$member\"}"
+        }
+      ],
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom",
+          "calcs": [
+            "last"
+          ]
+        }
+      }
+    }
+  ]
+}

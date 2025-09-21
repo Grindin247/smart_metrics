@@ -1,0 +1,53 @@
+{
+  "id": null,
+  "title": "Family Metrics Starter",
+  "timezone": "browser",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "10s",
+  "panels": [
+    {
+      "type": "timeseries",
+      "title": "Selected Metric",
+      "gridPos": {
+        "h": 12,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "targets": [
+        {
+          "expr": "$metric{member=\"$member\"}"
+        }
+      ]
+    }
+  ],
+  "templating": {
+    "list": [
+      {
+        "name": "metric",
+        "type": "query",
+        "datasource": "Prometheus",
+        "refresh": 2,
+        "query": "label_values({__name__=~\"family_.*\"}, __name__)",
+        "regex": "",
+        "sort": 1,
+        "multi": false,
+        "includeAll": false,
+        "current": {
+          "text": "family_heartrate_bpm",
+          "value": "family_heartrate_bpm"
+        }
+      },
+      {
+        "name": "member",
+        "type": "query",
+        "datasource": "Prometheus",
+        "refresh": 2,
+        "query": "label_values($metric, member)",
+        "multi": false,
+        "includeAll": false
+      }
+    ]
+  }
+}
